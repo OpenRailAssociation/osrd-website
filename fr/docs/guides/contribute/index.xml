@@ -52,8 +52,8 @@ virtuelles linux pour build et exécuter des images.&lt;/p>
 &lt;ul>
 &lt;li>Si vous êtes sous linux, installez docker engine &lt;a href="https://docs.docker.com/engine/install/#supported-platforms">via votre gestionnaire de packet&lt;/a>&lt;/li>
 &lt;li>Si vous êtes sous MacOS / Windows, installez &lt;a href="https://www.docker.com/products/docker-desktop/">docker desktop&lt;/a> si vous y êtes autorisés&lt;/li>
-&lt;li>Si vous êtes sous windows, et voulez faire fonctionner docker sous WSL, ou ne pouvez pas utiliser docker desktop, suivez le &lt;a href="https://osrd.fr/fr/docs/guides/contribute/install-docker/#docker-sous-wsl">guide docker sous WSL&lt;/a>&lt;/li>
-&lt;li>Si vous êtes sous MacOS, et vous ne pouvez pas utiliser docker desktop, suivez le &lt;a href="https://osrd.fr/fr/docs/guides/contribute/install-docker/#macos-colima">guide colima pour MacOS&lt;/a>&lt;/li>
+&lt;li>Si vous êtes sous windows, et voulez faire fonctionner docker sous WSL, ou ne pouvez pas utiliser docker desktop, suivez le &lt;a href="#docker-sous-wsl">guide docker sous WSL&lt;/a>&lt;/li>
+&lt;li>Si vous êtes sous MacOS, et vous ne pouvez pas utiliser docker desktop, suivez le &lt;a href="#macos-colima">guide colima pour MacOS&lt;/a>&lt;/li>
 &lt;/ul>
 &lt;h2 id="docker-sous-wsl">Docker sous WSL&lt;/h2>
 &lt;p>Cette option d&amp;rsquo;installation est très utile, car elle permet de disposer d&amp;rsquo;une installation tout à fait normale de docker engine Linux à l&amp;rsquo;intérieur de WSL, qui reste accessible depuis Windows.&lt;/p></description></item><item><title/><link>https://osrd.fr/fr/docs/guides/contribute/review-process/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://osrd.fr/fr/docs/guides/contribute/review-process/</guid><description>&lt;h2 id="cycle-de-review">Cycle de review&lt;/h2>

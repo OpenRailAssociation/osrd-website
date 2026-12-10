@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Design documents on OSRD</title><link>https://osrd.fr/en/docs/reference/design-docs/</link><description>Recent content in Design documents on OSRD</description><generator>Hugo</generator><language>en</language><atom:link href="https://osrd.fr/en/docs/reference/design-docs/index.xml" rel="self" type="application/rss+xml"/><item><title>osm-to-railjson</title><link>https://osrd.fr/en/docs/reference/design-docs/osm-to-railjson/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://osrd.fr/en/docs/reference/design-docs/osm-to-railjson/</guid><description>&lt;h2 id="summary">&lt;strong>Summary&lt;/strong>&lt;/h2>
 &lt;p>Here are the step involved in &lt;a href="https://github.com/OpenRailAssociation/osrd/tree/dev/editoast/osm_to_railjson">osm-to-railjson&lt;/a>:&lt;/p>
 &lt;ul>
-&lt;li>&lt;a href="https://osrd.fr/en/docs/reference/design-docs/osm-to-railjson/#graph">Graph&lt;/a>&lt;/li>
-&lt;li>&lt;a href="https://osrd.fr/en/docs/reference/design-docs/osm-to-railjson/#tracks-sections">Tracks sections&lt;/a>&lt;/li>
-&lt;li>&lt;a href="https://osrd.fr/en/docs/reference/design-docs/osm-to-railjson/#switches-and-buffer-stops">Switches and buffer stops&lt;/a>&lt;/li>
-&lt;li>&lt;a href="https://osrd.fr/en/docs/reference/design-docs/osm-to-railjson/#speed-sections">Speed sections&lt;/a>&lt;/li>
-&lt;li>&lt;a href="https://osrd.fr/en/docs/reference/design-docs/osm-to-railjson/#electrifications">Electrifications&lt;/a>&lt;/li>
-&lt;li>&lt;a href="https://osrd.fr/en/docs/reference/design-docs/osm-to-railjson/#operational-points">Operational points&lt;/a>&lt;/li>
-&lt;li>&lt;a href="https://osrd.fr/en/docs/reference/design-docs/osm-to-railjson/#signals">Signals&lt;/a>&lt;/li>
-&lt;li>&lt;a href="https://osrd.fr/en/docs/reference/design-docs/osm-to-railjson/#detectors">Detectors&lt;/a>&lt;/li>
-&lt;li>&lt;a href="https://osrd.fr/en/docs/reference/design-docs/osm-to-railjson/#routes">Routes&lt;/a>&lt;/li>
+&lt;li>&lt;a href="#graph">Graph&lt;/a>&lt;/li>
+&lt;li>&lt;a href="#tracks-sections">Tracks sections&lt;/a>&lt;/li>
+&lt;li>&lt;a href="#switches-and-buffer-stops">Switches and buffer stops&lt;/a>&lt;/li>
+&lt;li>&lt;a href="#speed-sections">Speed sections&lt;/a>&lt;/li>
+&lt;li>&lt;a href="#electrifications">Electrifications&lt;/a>&lt;/li>
+&lt;li>&lt;a href="#operational-points">Operational points&lt;/a>&lt;/li>
+&lt;li>&lt;a href="#signals">Signals&lt;/a>&lt;/li>
+&lt;li>&lt;a href="#detectors">Detectors&lt;/a>&lt;/li>
+&lt;li>&lt;a href="#routes">Routes&lt;/a>&lt;/li>
 &lt;/ul>
 &lt;h3 id="graph">&lt;strong>Graph&lt;/strong>&lt;/h3>
 &lt;p>To create a graph from the OSM nodes and ways, &lt;a href="https://github.com/rust-transit/osm4routing2">osm4routing&lt;/a> is used.&lt;/p>
@@ -31,7 +31,7 @@ Planned operations can be disrupted if a train is slowed down, prevented from pr
 &lt;li>&lt;strong>spacing conflicts&lt;/strong>: insufficient spacing between trains sharing the same path&lt;/li>
 &lt;li>&lt;strong>routing conflicts&lt;/strong>: insufficient spacing between trains with intersecting paths&lt;/li>
 &lt;/ul>
-&lt;p>Some other kinds of conflicts may be detected &lt;em>later on&lt;/em>:&lt;/p></description></item><item><title>Timetable v2</title><link>https://osrd.fr/en/docs/reference/design-docs/timetable/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://osrd.fr/en/docs/reference/design-docs/timetable/</guid><description>&lt;p>&lt;img src="https://osrd.fr/en/docs/reference/design-docs/timetable/timetable.svg" alt="Test">&lt;/p>
+&lt;p>Some other kinds of conflicts may be detected &lt;em>later on&lt;/em>:&lt;/p></description></item><item><title>Timetable v2</title><link>https://osrd.fr/en/docs/reference/design-docs/timetable/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://osrd.fr/en/docs/reference/design-docs/timetable/</guid><description>&lt;p>&lt;img src="timetable.svg" alt="Test">&lt;/p>
 &lt;h2 id="design-decisions">Design decisions&lt;/h2>
 &lt;p>Some major changes were made between our first version of the timetable and the new one:&lt;/p>
 &lt;ul>

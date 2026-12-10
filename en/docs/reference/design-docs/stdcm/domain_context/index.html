@@ -117,10 +117,10 @@ the reservation of an element can block a specific zone
 that becomes inaccessible to other trains, and this reservation
 lasts for a given time interval.</p><p>It can be displayed
 on a chart, with the time on the horizontal axis
-and the distance traveled on the vertical axis.</p><p><img src=/en/docs/reference/design-docs/stdcm/domain_context/space_time_chart.png alt="Space-time chart"></p><blockquote><p>Example of a space-time chart displaying the passage of a train.</p><p>The colors here represent aspects of the signals, but
+and the distance traveled on the vertical axis.</p><p><img src=space_time_chart.png alt="Space-time chart"></p><blockquote><p>Example of a space-time chart displaying the passage of a train.</p><p>The colors here represent aspects of the signals, but
 display a consumption of the capacity as well:
 when these blocks overlap for two trains, they conflict.</p></blockquote><p>There is a <strong>conflict</strong> between two trains when they reserve
-the same object at the same time, in incompatible configurations.</p><p><img src=/en/docs/reference/design-docs/stdcm/domain_context/conflict.png alt="Space-time chart with conflict"></p><blockquote><p>Example of a space-time graph with a conflict: the second train
+the same object at the same time, in incompatible configurations.</p><p><img src=conflict.png alt="Space-time chart with conflict"></p><blockquote><p>Example of a space-time graph with a conflict: the second train
 is faster than the first one, they are in conflict at the end
 of the path, when the rectangles overlap.</p><p>When simulating this timetable, the second train would be
 slowed down by the yellow signals, caused by the

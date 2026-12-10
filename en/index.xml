@@ -244,7 +244,7 @@ This is the class that handles the &amp;ldquo;path&amp;rdquo; aspect of the deci
 &lt;p>To calculate the displacement of the train over time, we must first calculate its speed at each instant.
 A simple way to obtain this speed is to calculate the acceleration.
 Thanks to the fundamental principle of dynamics, the acceleration of the train at each instant is directly dependent on the different forces applied to it: $$ \sum \vec{F}=m\vec{a} $$&lt;/p></description></item><item><title>Editoast internal authorization API</title><link>https://osrd.fr/en/docs/reference/design-docs/auth/editoast-internal-api/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://osrd.fr/en/docs/reference/design-docs/auth/editoast-internal-api/</guid><description>&lt;div class="pageinfo pageinfo-warn">
-&lt;p>This document is an annex to the &lt;a href="https://osrd.fr/en/docs/reference/design-docs/">main authorization design document&lt;/a>&lt;/p>
+&lt;p>This document is an annex to the &lt;a href="..">main authorization design document&lt;/a>&lt;/p>
 
 &lt;/div>
 
@@ -273,15 +273,15 @@ This can divide by 3 the time taken by the osm_to_railjson generation.&lt;/p></d
 &lt;p>Modification, addition or deletion of the &lt;strong>shading&lt;/strong> other than as presented in the logos &lt;strong>are not authorised&lt;/strong> (this applies more generally throughout the design, the choice to use &lt;em>drop shadows&lt;/em> is part of the design considerations, it is not a variable element).&lt;/p></description></item><item><title>osm-to-railjson</title><link>https://osrd.fr/en/docs/reference/design-docs/osm-to-railjson/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://osrd.fr/en/docs/reference/design-docs/osm-to-railjson/</guid><description>&lt;h2 id="summary">&lt;strong>Summary&lt;/strong>&lt;/h2>
 &lt;p>Here are the step involved in &lt;a href="https://github.com/OpenRailAssociation/osrd/tree/dev/editoast/osm_to_railjson">osm-to-railjson&lt;/a>:&lt;/p>
 &lt;ul>
-&lt;li>&lt;a href="https://osrd.fr/en/docs/reference/design-docs/osm-to-railjson/#graph">Graph&lt;/a>&lt;/li>
-&lt;li>&lt;a href="https://osrd.fr/en/docs/reference/design-docs/osm-to-railjson/#tracks-sections">Tracks sections&lt;/a>&lt;/li>
-&lt;li>&lt;a href="https://osrd.fr/en/docs/reference/design-docs/osm-to-railjson/#switches-and-buffer-stops">Switches and buffer stops&lt;/a>&lt;/li>
-&lt;li>&lt;a href="https://osrd.fr/en/docs/reference/design-docs/osm-to-railjson/#speed-sections">Speed sections&lt;/a>&lt;/li>
-&lt;li>&lt;a href="https://osrd.fr/en/docs/reference/design-docs/osm-to-railjson/#electrifications">Electrifications&lt;/a>&lt;/li>
-&lt;li>&lt;a href="https://osrd.fr/en/docs/reference/design-docs/osm-to-railjson/#operational-points">Operational points&lt;/a>&lt;/li>
-&lt;li>&lt;a href="https://osrd.fr/en/docs/reference/design-docs/osm-to-railjson/#signals">Signals&lt;/a>&lt;/li>
-&lt;li>&lt;a href="https://osrd.fr/en/docs/reference/design-docs/osm-to-railjson/#detectors">Detectors&lt;/a>&lt;/li>
-&lt;li>&lt;a href="https://osrd.fr/en/docs/reference/design-docs/osm-to-railjson/#routes">Routes&lt;/a>&lt;/li>
+&lt;li>&lt;a href="#graph">Graph&lt;/a>&lt;/li>
+&lt;li>&lt;a href="#tracks-sections">Tracks sections&lt;/a>&lt;/li>
+&lt;li>&lt;a href="#switches-and-buffer-stops">Switches and buffer stops&lt;/a>&lt;/li>
+&lt;li>&lt;a href="#speed-sections">Speed sections&lt;/a>&lt;/li>
+&lt;li>&lt;a href="#electrifications">Electrifications&lt;/a>&lt;/li>
+&lt;li>&lt;a href="#operational-points">Operational points&lt;/a>&lt;/li>
+&lt;li>&lt;a href="#signals">Signals&lt;/a>&lt;/li>
+&lt;li>&lt;a href="#detectors">Detectors&lt;/a>&lt;/li>
+&lt;li>&lt;a href="#routes">Routes&lt;/a>&lt;/li>
 &lt;/ul>
 &lt;h3 id="graph">&lt;strong>Graph&lt;/strong>&lt;/h3>
 &lt;p>To create a graph from the OSM nodes and ways, &lt;a href="https://github.com/rust-transit/osm4routing2">osm4routing&lt;/a> is used.&lt;/p>
@@ -310,7 +310,7 @@ changes are required to meet expectations.&lt;/p>
 &lt;li>handle rich train state (pantograph position, battery state)&lt;/li>
 &lt;li>allow for different margin algorithms&lt;/li>
 &lt;li>integrate driver behavior properties&lt;/li>
-&lt;li>be easy to integrate with &lt;a href="https://osrd.fr/en/docs/reference/design-docs/timetable/">timetable v2&lt;/a>&lt;/li>
+&lt;li>be easy to integrate with &lt;a href="../timetable/">timetable v2&lt;/a>&lt;/li>
 &lt;li>handle both:
 &lt;ul>
 &lt;li>simulations of a full trip, with a complete known path, possibly following a schedule&lt;/li>
@@ -396,8 +396,8 @@ operating system, docker relies on virtual machines to build and run images.&lt;
 &lt;ul>
 &lt;li>If you&amp;rsquo;re on linux, install docker engine &lt;a href="https://docs.docker.com/engine/install/#supported-platforms">using your package manager&lt;/a>&lt;/li>
 &lt;li>If you&amp;rsquo;re on MacOS / Windows, install &lt;a href="https://www.docker.com/products/docker-desktop/">docker desktop&lt;/a> if you are allowed to&lt;/li>
-&lt;li>If you&amp;rsquo;re on windows and want to get docker running within WSL, or can&amp;rsquo;t use docker desktop, follow the &lt;a href="https://osrd.fr/en/docs/guides/contribute/install-docker/#docker-on-wsl">docker on WSL tutorial&lt;/a>&lt;/li>
-&lt;li>If you&amp;rsquo;re on MacOS and can&amp;rsquo;t use docker desktop, follow the &lt;a href="https://osrd.fr/en/docs/guides/contribute/install-docker/#macos-colima">MacOS colima tutorial&lt;/a>&lt;/li>
+&lt;li>If you&amp;rsquo;re on windows and want to get docker running within WSL, or can&amp;rsquo;t use docker desktop, follow the &lt;a href="#docker-on-wsl">docker on WSL tutorial&lt;/a>&lt;/li>
+&lt;li>If you&amp;rsquo;re on MacOS and can&amp;rsquo;t use docker desktop, follow the &lt;a href="#macos-colima">MacOS colima tutorial&lt;/a>&lt;/li>
 &lt;/ul>
 &lt;h2 id="docker-on-wsl">Docker on WSL&lt;/h2>
 &lt;p>This install option is very useful, as it allows having a perfectly normal linux install of docker engine inside WSL, which can still be reached from windows.&lt;/p></description></item><item><title>Conflict detection</title><link>https://osrd.fr/en/docs/reference/design-docs/stdcm/pathfinding_module/conflict_detection/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://osrd.fr/en/docs/reference/design-docs/stdcm/pathfinding_module/conflict_detection/</guid><description>&lt;p>Once we know what paths we can use, we need to know when they
@@ -431,7 +431,7 @@ when it&amp;rsquo;s not restrictive anymore.&lt;/p></description></item><item><t
 &lt;/font>
 &lt;p>This page gives an example of how the data formats are used to describe an infrastructure in &lt;strong>OSRD&lt;/strong>.&lt;/p>
 &lt;p>For this purpose, let&amp;rsquo;s take as an example the following toy infrastructure:&lt;/p>
-&lt;p>&lt;img src="https://osrd.fr/en/docs/explanation/models/data-models-full-example/svg_diagrams/small_infra_diagram.drawio.en.svg" alt="Toy infrastructure diagram">&lt;/p>
+&lt;p>&lt;img src="svg_diagrams/small_infra_diagram.drawio.en.svg" alt="Toy infrastructure diagram">&lt;/p>
 
 
 &lt;div class="alert alert-info" role="alert">
@@ -471,7 +471,7 @@ destination station 15 minutes later. Making the train leave at
 &lt;font color=#aa026d>
 &lt;h3 id="a-specific-interface-in-the-osrd-core-service">A specific interface in the OSRD Core service&lt;/h3>
 &lt;/font>
-&lt;p>The envelope system is part of the core service of OSRD (see &lt;a href="https://osrd.fr/en/docs/explanation/containers-architecture/">software architecture&lt;/a>).&lt;/p>
+&lt;p>The envelope system is part of the core service of OSRD (see &lt;a href="https://osrd.fr/docs/explanation/containers-architecture">software architecture&lt;/a>).&lt;/p>
 &lt;p>Its main components are :&lt;/p>
 &lt;p>&lt;strong>1 - EnvelopePart:&lt;/strong> space/speed curve, defined as a sequence of points and having metadata indicating for example if it is an acceleration curve, a braking curve, a speed hold curve, etc.&lt;/p></description></item><item><title>Driving instructions</title><link>https://osrd.fr/en/docs/reference/design-docs/train-sim-v3/driving-instruction/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://osrd.fr/en/docs/reference/design-docs/train-sim-v3/driving-instruction/</guid><description>&lt;p>Driving instructions model what the train has to do, and under what conditions.
 Driving instructions are generated using domain constraints such as:&lt;/p>
@@ -550,17 +550,17 @@ Compiler --&amp;gt; ConcreteDrivingInstruction&lt;/pre>
 its speed. But it is not possible to see beyond the current edge.
 This makes it difficult to compute braking curves, because
 they can span over several edges.&lt;/p>
-&lt;p>&lt;img src="https://osrd.fr/en/docs/reference/design-docs/stdcm/pathfinding_module/backtracking/discontinuity.png" alt="Discontinuity">&lt;/p>
+&lt;p>&lt;img src="discontinuity.png" alt="Discontinuity">&lt;/p>
 &lt;blockquote>
 &lt;p>This example illustrates the problem: by default
 the first edge is explored by going at maximum speed.
 The destination is only visible once the second edge is visited,
-which doesn&amp;rsquo;t leave enough distance to stop.&lt;/p></description></item><item><title>Pipeline</title><link>https://osrd.fr/en/docs/explanation/running_time_calculation/pipeline/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://osrd.fr/en/docs/explanation/running_time_calculation/pipeline/</guid><description>&lt;p>The walk calculation in OSRD is a 4-step process, each using &lt;a href="https://osrd.fr/en/docs/explanation/running_time_calculation/envelopes_system/">the envelopes system&lt;/a>:&lt;/p>
+which doesn&amp;rsquo;t leave enough distance to stop.&lt;/p></description></item><item><title>Pipeline</title><link>https://osrd.fr/en/docs/explanation/running_time_calculation/pipeline/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://osrd.fr/en/docs/explanation/running_time_calculation/pipeline/</guid><description>&lt;p>The walk calculation in OSRD is a 4-step process, each using &lt;a href="envelopes_system">the envelopes system&lt;/a>:&lt;/p>
 &lt;ol>
-&lt;li>&lt;a href="https://osrd.fr/en/docs/explanation/running_time_calculation/pipeline/#calculation-of-the-most-restricted-speed-profile-mrsp">Construction of the most restrictive speed profile&lt;/a>&lt;/li>
-&lt;li>&lt;a href="https://osrd.fr/en/docs/explanation/running_time_calculation/pipeline/#calculation-of-the-max-speed-profile">Addition of the different braking curves&lt;/a>&lt;/li>
-&lt;li>&lt;a href="https://osrd.fr/en/docs/explanation/running_time_calculation/pipeline/#calculation-of-the-max-effort-profile">Adding the different acceleration curves and checking the constant speed curves&lt;/a>&lt;/li>
-&lt;li>&lt;a href="https://osrd.fr/en/docs/explanation/running_time_calculation/pipeline/#application-of-allowances">Application of allowance(s)&lt;/a>&lt;/li>
+&lt;li>&lt;a href="#calculation-of-the-most-restricted-speed-profile-mrsp">Construction of the most restrictive speed profile&lt;/a>&lt;/li>
+&lt;li>&lt;a href="#calculation-of-the-max-speed-profile">Addition of the different braking curves&lt;/a>&lt;/li>
+&lt;li>&lt;a href="#calculation-of-the-max-effort-profile">Adding the different acceleration curves and checking the constant speed curves&lt;/a>&lt;/li>
+&lt;li>&lt;a href="#application-of-allowances">Application of allowance(s)&lt;/a>&lt;/li>
 &lt;/ol>
 &lt;p>&amp;nbsp;&lt;/p>
 &lt;font color=#aa026d>
@@ -586,10 +586,10 @@ This reaction is expressed as a new train state.&lt;/p>
 &lt;li>a slowdown coefficient, which is used to adjust how much the train is slowed down compared to a
 full power simulation.&lt;/li>
 &lt;/ul>
-&lt;p>The driver behavior modules are supposed to have different implementations, which would interpret the slow down coefficient differently.&lt;/p></description></item><item><title>Governance</title><link>https://osrd.fr/en/about/governance/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://osrd.fr/en/about/governance/</guid><description>&lt;p>OSRD is currently developed by a &lt;a href="https://osrd.fr/en/join-us/">team of full-time developers at SNCF Réseau&lt;/a>, financed by SNCF Réseau, the French state and the European Union.&lt;/p>
+&lt;p>The driver behavior modules are supposed to have different implementations, which would interpret the slow down coefficient differently.&lt;/p></description></item><item><title>Governance</title><link>https://osrd.fr/en/about/governance/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://osrd.fr/en/about/governance/</guid><description>&lt;p>OSRD is currently developed by a &lt;a href="../../join-us">team of full-time developers at SNCF Réseau&lt;/a>, financed by SNCF Réseau, the French state and the European Union.&lt;/p>
 &lt;p>One of the ambitions of OSRD is to help with &lt;strong>timetabling on a European scale&lt;/strong>.&lt;/p>
 &lt;p>To reach this goal, OSRD has to take local features into account by consulting and collaborating with railway companies, infrastructure operators, research teams and any other interested actors.&lt;/p>
-&lt;p>If you are a company/team wanting to:&lt;/p></description></item><item><title>Data-flow</title><link>https://osrd.fr/en/docs/reference/architecture/data_flow/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://osrd.fr/en/docs/reference/architecture/data_flow/</guid><description>&lt;p>&lt;img src="https://osrd.fr/en/docs/reference/architecture/data_flow/data_flow.svg" alt="Data-flow diagram">&lt;/p></description></item><item><title>Services</title><link>https://osrd.fr/en/docs/reference/architecture/services/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://osrd.fr/en/docs/reference/architecture/services/</guid><description>&lt;p>It is a multi-service architecture where several software components interact with each other. This choice was made to ensure the modularity of the code and to guarantee the usability of certain OSRD services by external applications.&lt;/p>
+&lt;p>If you are a company/team wanting to:&lt;/p></description></item><item><title>Data-flow</title><link>https://osrd.fr/en/docs/reference/architecture/data_flow/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://osrd.fr/en/docs/reference/architecture/data_flow/</guid><description>&lt;p>&lt;img src="data_flow.svg" alt="Data-flow diagram">&lt;/p></description></item><item><title>Services</title><link>https://osrd.fr/en/docs/reference/architecture/services/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://osrd.fr/en/docs/reference/architecture/services/</guid><description>&lt;p>It is a multi-service architecture where several software components interact with each other. This choice was made to ensure the modularity of the code and to guarantee the usability of certain OSRD services by external applications.&lt;/p>
 &lt;ul>
 &lt;li>Valkey is configured as &lt;code>maxmemory-policy=allkeys-lru&lt;/code> (&lt;a href="https://valkey.io/topics/lru-cache/">documentation&lt;/a>)&lt;/li>
 &lt;li>Osrdyne has multiple drivers to support:
@@ -608,7 +608,7 @@ full power simulation.&lt;/li>
 &lt;/li>
 &lt;li>Some &lt;code>editoast&lt;/code> endpoints require an &lt;code>InfraCache&lt;/code> object which makes them stateful. These endpoints are only used in the &lt;code>editoast-stateful&lt;/code> service. Doing so most endpoints are run by a scalable service.&lt;/li>
 &lt;/ul>
-&lt;p>&lt;img src="https://osrd.fr/en/docs/reference/architecture/services/services.en.svg" alt="Services architecture">&lt;/p></description></item><item><title>Conflict detection</title><link>https://osrd.fr/en/docs/reference/design-docs/conflict-detection/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://osrd.fr/en/docs/reference/design-docs/conflict-detection/</guid><description>&lt;div class="pageinfo pageinfo-warning">
+&lt;p>&lt;img src="services.en.svg" alt="Services architecture">&lt;/p></description></item><item><title>Conflict detection</title><link>https://osrd.fr/en/docs/reference/design-docs/conflict-detection/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://osrd.fr/en/docs/reference/design-docs/conflict-detection/</guid><description>&lt;div class="pageinfo pageinfo-warning">
 &lt;p>This document is a work in progress&lt;/p>
 
 &lt;/div>
@@ -624,7 +624,7 @@ Planned operations can be disrupted if a train is slowed down, prevented from pr
 &lt;p>Some other kinds of conflicts may be detected &lt;em>later on&lt;/em>:&lt;/p></description></item><item><title>Allowances</title><link>https://osrd.fr/en/docs/explanation/running_time_calculation/allowances/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://osrd.fr/en/docs/explanation/running_time_calculation/allowances/</guid><description>&lt;font color=#aa026d>
 &lt;h3 id="the-purpose-of-allowances">The purpose of allowances&lt;/h3>
 &lt;/font>
-&lt;p>As explained in the &lt;a href="https://osrd.fr/en/docs/explanation/running_time_calculation/pipeline/#calculation-of-the-max-effort-profile">calculation of the Max Effort Profile&lt;/a>, the &lt;strong>basic running time&lt;/strong> represents the most stretched run normally achievable, i.e. the fastest possible run of the given equipment on the given route. The train accelerates to the maximum, travels as fast as possible according to the different speed limits and driving capabilities, and brakes to the maximum.&lt;/p>
+&lt;p>As explained in the &lt;a href="pipeline/#calculation-of-the-max-effort-profile">calculation of the Max Effort Profile&lt;/a>, the &lt;strong>basic running time&lt;/strong> represents the most stretched run normally achievable, i.e. the fastest possible run of the given equipment on the given route. The train accelerates to the maximum, travels as fast as possible according to the different speed limits and driving capabilities, and brakes to the maximum.&lt;/p>
 &lt;p>This basic run has a major disadvantage: if a train leaves 10 minutes late, it will arrive at best 10 minutes late, because by definition it is impossible for it to run faster than the basic run. Therefore, trains are scheduled with one or more allowances added. The allowances are a relaxation of the train&amp;rsquo;s route, an addition of time to the scheduled timetable, which inevitably results in a lowering of running speeds.&lt;/p></description></item><item><title>Search space and decision tree</title><link>https://osrd.fr/en/docs/reference/design-docs/stdcm/pathfinding_module/graph_representation/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://osrd.fr/en/docs/reference/design-docs/stdcm/pathfinding_module/graph_representation/</guid><description>&lt;p>Now that we can enumerate the paths and identify conflicts, we need
 to build the final decision tree that avoids all conflicts.&lt;/p>
 
@@ -654,7 +654,7 @@ we can run a pathfinding algorithm. In this case, we use an
 &lt;h3 id="node-ordering">Node ordering&lt;/h3>
 &lt;p>We currently define a hierarchy across different criteria:
 we first compare the most important one, and move on
-to the next if equal, until we reach the end of the list.&lt;/p></description></item><item><title>Timetable v2</title><link>https://osrd.fr/en/docs/reference/design-docs/timetable/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://osrd.fr/en/docs/reference/design-docs/timetable/</guid><description>&lt;p>&lt;img src="https://osrd.fr/en/docs/reference/design-docs/timetable/timetable.svg" alt="Test">&lt;/p>
+to the next if equal, until we reach the end of the list.&lt;/p></description></item><item><title>Timetable v2</title><link>https://osrd.fr/en/docs/reference/design-docs/timetable/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://osrd.fr/en/docs/reference/design-docs/timetable/</guid><description>&lt;p>&lt;img src="timetable.svg" alt="Test">&lt;/p>
 &lt;h2 id="design-decisions">Design decisions&lt;/h2>
 &lt;p>Some major changes were made between our first version of the timetable and the new one:&lt;/p>
 &lt;ul>

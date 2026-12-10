@@ -13,7 +13,7 @@ changes are required to meet expectations.&lt;/p>
 &lt;li>handle rich train state (pantograph position, battery state)&lt;/li>
 &lt;li>allow for different margin algorithms&lt;/li>
 &lt;li>integrate driver behavior properties&lt;/li>
-&lt;li>be easy to integrate with &lt;a href="https://osrd.fr/en/docs/reference/design-docs/timetable/">timetable v2&lt;/a>&lt;/li>
+&lt;li>be easy to integrate with &lt;a href="../timetable/">timetable v2&lt;/a>&lt;/li>
 &lt;li>handle both:
 &lt;ul>
 &lt;li>simulations of a full trip, with a complete known path, possibly following a schedule&lt;/li>

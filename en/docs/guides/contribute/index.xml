@@ -51,8 +51,8 @@ operating system, docker relies on virtual machines to build and run images.&lt;
 &lt;ul>
 &lt;li>If you&amp;rsquo;re on linux, install docker engine &lt;a href="https://docs.docker.com/engine/install/#supported-platforms">using your package manager&lt;/a>&lt;/li>
 &lt;li>If you&amp;rsquo;re on MacOS / Windows, install &lt;a href="https://www.docker.com/products/docker-desktop/">docker desktop&lt;/a> if you are allowed to&lt;/li>
-&lt;li>If you&amp;rsquo;re on windows and want to get docker running within WSL, or can&amp;rsquo;t use docker desktop, follow the &lt;a href="https://osrd.fr/en/docs/guides/contribute/install-docker/#docker-on-wsl">docker on WSL tutorial&lt;/a>&lt;/li>
-&lt;li>If you&amp;rsquo;re on MacOS and can&amp;rsquo;t use docker desktop, follow the &lt;a href="https://osrd.fr/en/docs/guides/contribute/install-docker/#macos-colima">MacOS colima tutorial&lt;/a>&lt;/li>
+&lt;li>If you&amp;rsquo;re on windows and want to get docker running within WSL, or can&amp;rsquo;t use docker desktop, follow the &lt;a href="#docker-on-wsl">docker on WSL tutorial&lt;/a>&lt;/li>
+&lt;li>If you&amp;rsquo;re on MacOS and can&amp;rsquo;t use docker desktop, follow the &lt;a href="#macos-colima">MacOS colima tutorial&lt;/a>&lt;/li>
 &lt;/ul>
 &lt;h2 id="docker-on-wsl">Docker on WSL&lt;/h2>
 &lt;p>This install option is very useful, as it allows having a perfectly normal linux install of docker engine inside WSL, which can still be reached from windows.&lt;/p></description></item><item><title/><link>https://osrd.fr/en/docs/guides/contribute/review-process/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://osrd.fr/en/docs/guides/contribute/review-process/</guid><description>&lt;h2 id="review-cycle">Review cycle&lt;/h2>

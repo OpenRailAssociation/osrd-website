@@ -34,7 +34,7 @@ destination station 15 minutes later. Making the train leave at
 its speed. But it is not possible to see beyond the current edge.
 This makes it difficult to compute braking curves, because
 they can span over several edges.&lt;/p>
-&lt;p>&lt;img src="https://osrd.fr/en/docs/reference/design-docs/stdcm/pathfinding_module/backtracking/discontinuity.png" alt="Discontinuity">&lt;/p>
+&lt;p>&lt;img src="discontinuity.png" alt="Discontinuity">&lt;/p>
 &lt;blockquote>
 &lt;p>This example illustrates the problem: by default
 the first edge is explored by going at maximum speed.

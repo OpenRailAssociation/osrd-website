@@ -20,7 +20,7 @@ considered point. This includes block and route lists.</li><li>We sometimes need
 point currently being evaluated, for proper conflict detection</li></ol><p>To do this, we have defined the class <code>InfraExplorer</code>.
 It has one purpose: <strong>enumerating all possible paths</strong>.
 This is the class that handles the &ldquo;path&rdquo; aspect of the decision tree.</p><p>It uses blocks (sections from signal to signal) as a main subdivision.
-It has 3 sections: the current block, predecessors, and a &ldquo;lookahead&rdquo;.</p><p><img src=/en/docs/reference/design-docs/stdcm/pathfinding_module/infrastructure_exploration/infra_explorer.svg alt="InfraExplorer structure"></p><p>In this example, the green arrows are the predecessor blocks.
+It has 3 sections: the current block, predecessors, and a &ldquo;lookahead&rdquo;.</p><p><img src=infra_explorer.svg alt="InfraExplorer structure"></p><p>In this example, the green arrows are the predecessor blocks.
 What happens there is considered to be immutable.</p><p>The red arrow is the current block. This is where we run
 train and signaling simulations, and where we deal with conflicts.</p><p>The blue arrows are part of the lookahead. This section hasn&rsquo;t
 been simulated yet, its only purpose is to know in advance
@@ -48,7 +48,7 @@ different paths, returning clones for each possibility.
 It&rsquo;s called when we need a more precise lookahead to properly identify
 conflicts, or when it&rsquo;s empty and we need to move forward.</p><p>A variation of this class can also keep track of the train simulation
 and time information (called <code>InfraExplorerWithEnvelope</code>).
-This is the version that is actually used to explore the infrastructure.</p><p>We now have a way to enumerate all possible paths:</p><p><img src=/en/docs/reference/design-docs/stdcm/pathfinding_module/infrastructure_exploration/infra-decision-tree.svg alt="Infra decision tree"></p></div><div class=td-content style=page-break-before:always><h1 id=pg-47b91c7f9ce15fcf0e7131cd9fc9dc37>2 - Conflict detection</h1><p>Once we know what paths we can use, we need to know when they
+This is the version that is actually used to explore the infrastructure.</p><p>We now have a way to enumerate all possible paths:</p><p><img src=infra-decision-tree.svg alt="Infra decision tree"></p></div><div class=td-content style=page-break-before:always><h1 id=pg-47b91c7f9ce15fcf0e7131cd9fc9dc37>2 - Conflict detection</h1><p>Once we know what paths we can use, we need to know when they
 can actually be used.</p><p>The <a href=https://osrd.fr/en/docs/reference/design-docs/conflict-detection/ title=documentation>documentation</a>
 of the conflict detection module explains how it&rsquo;s done internally.
 Generally speaking, a train is in conflict when it has to slow down
@@ -80,10 +80,10 @@ time shift is 1:00.</li><li>At some point, an edge becomes unavailable 20 minute
 train passage. The value is now at 20 for any edge accessed from here.</li><li>The departure time is then delayed by 5 minutes to avoid a conflict.
 The maximum time shift value is now at 15 minutes.</li><li>This process is applied until the destination is found,
 or until no more delay can be added this way.</li></ul></blockquote><h4 id=engineering-allowances>Engineering allowances</h4><p>Once the maximum delay is at 0, the delay needs to be added
-between two points of the path.</p><p><img src=/en/docs/reference/design-docs/stdcm/pathfinding_module/conflict_avoidance/engineering_allowance.png alt="Engineering allowances (1/2)"></p><p>The idea is the same as the one used to fix speed discontinuities:
+between two points of the path.</p><p><img src=engineering_allowance.png alt="Engineering allowances (1/2)"></p><p>The idea is the same as the one used to fix speed discontinuities:
 new edges are created, replacing the previous ones.
 The new edges have an engineering allowance, to add the delay where
-it is possible.</p><p><img src=/en/docs/reference/design-docs/stdcm/pathfinding_module/conflict_avoidance/engineering_allowance_edges.png alt="Engineering allowances (2/2)"></p><p>computing an
+it is possible.</p><p><img src=engineering_allowance_edges.png alt="Engineering allowances (2/2)"></p><p>computing an
 <a href=https://osrd.fr/en/docs/explanation/running_time_calculation/allowances/ title=allowances>engineering allowance</a>
 is a feature of the running-time
 calculation module. It adds a given delay between two points of
@@ -104,20 +104,20 @@ page, which is now run even when no standard allowance
 have been set.</p></div><div class=td-content style=page-break-before:always><h1 id=pg-74094845d6db946e31db476ef1c506a2>4 - Discontinuities and backtracking</h1><h4 id=the-discontinuity-problem>The discontinuity problem</h4><p>When a new graph edge is visited, a simulation is run to evaluate
 its speed. But it is not possible to see beyond the current edge.
 This makes it difficult to compute braking curves, because
-they can span over several edges.</p><p><img src=/en/docs/reference/design-docs/stdcm/pathfinding_module/backtracking/discontinuity.png alt=Discontinuity></p><blockquote><p>This example illustrates the problem: by default
+they can span over several edges.</p><p><img src=discontinuity.png alt=Discontinuity></p><blockquote><p>This example illustrates the problem: by default
 the first edge is explored by going at maximum speed.
 The destination is only visible once the second edge is visited,
 which doesn&rsquo;t leave enough distance to stop.</p></blockquote><h4 id=solution--backtracking>Solution : backtracking</h4><p>To solve this problem, when an edge is generated with a
 discontinuity in the speed envelopes, the algorithm goes back
 over the previous edges to create new ones that include the
 decelerations.</p><p>To give a simplified example, on a path of 4 edges
-where the train can accelerate or decelerate by 10km/h per edge:</p><p><img src=/en/docs/reference/design-docs/stdcm/pathfinding_module/backtracking/backtracking_1.png alt="Discontinuity (edge version, 1/2)"></p><p>For the train to stop at the end of route 4, it must be at most
+where the train can accelerate or decelerate by 10km/h per edge:</p><p><img src=backtracking_1.png alt="Discontinuity (edge version, 1/2)"></p><p>For the train to stop at the end of route 4, it must be at most
 at 10km/h at the end of edge 3. A new edge is then created on
 edge 3, which ends at 10km/h. A deceleration is computed
 backwards from the end of the edge back to the start,
 until the original curve is met (or the start of the edge).</p><p>In this example, the discontinuity has only been moved to the
 transition between edges 2 and 3. The process is then repeated
-on edge 2, which gives the following result:</p><p><img src=/en/docs/reference/design-docs/stdcm/pathfinding_module/backtracking/backtracking_2.png alt="Discontinuity (edge version, 2/2)"></p><p>Old edges are still present in the graph as they can lead to other solutions.</p></div><div class=td-content style=page-break-before:always><h1 id=pg-12bb8a99ebcc826ad37983a300610aed>5 - Search space and decision tree</h1><p>Now that we can enumerate the paths and identify conflicts, we need
+on edge 2, which gives the following result:</p><p><img src=backtracking_2.png alt="Discontinuity (edge version, 2/2)"></p><p>Old edges are still present in the graph as they can lead to other solutions.</p></div><div class=td-content style=page-break-before:always><h1 id=pg-12bb8a99ebcc826ad37983a300610aed>5 - Search space and decision tree</h1><p>Now that we can enumerate the paths and identify conflicts, we need
 to build the final decision tree that avoids all conflicts.</p><div class="alert alert-info" role=alert>In terms of implementation, we would like to have a class with a similar
 purpose as <code>InfraExplorer</code>, but currently it&rsquo;s all over the place.
 There&rsquo;s <a href=https://github.com/OpenRailAssociation/osrd/issues/15685>a refactoring issue</a>,
@@ -125,7 +125,7 @@ but we may not have the time to do it.</div><p>The search space is described as 
 Edges are generally one signaling block long, but may be shorter
 in case of stops.</p><p>Generating new edges on a given path follow this sequence:</p><ol><li>The train movement is generated on the new segment (time and speed at each point)</li><li>Conflicts are identified during this time segment</li><li><em>Openings</em> are identified</li><li>One edge is generated per opening</li></ol><p>An &ldquo;opening&rdquo; is an available time window between two occupied blocks.
 When there are several different openings, we get to choose if the
-new train goes before or after another train or work schedule.</p><p>On one given path, we now have a decision tree that looks like this:</p><p><img src=/en/docs/reference/design-docs/stdcm/pathfinding_module/graph_representation/space-time-chart-decision-tree.svg alt="Space time decision tree"></p><h3 id=delays>Delays</h3><p>We often need to <strong>add delay</strong> to the current simulation to actually go
+new train goes before or after another train or work schedule.</p><p>On one given path, we now have a decision tree that looks like this:</p><p><img src=space-time-chart-decision-tree.svg alt="Space time decision tree"></p><h3 id=delays>Delays</h3><p>We often need to <strong>add delay</strong> to the current simulation to actually go
 through an opening, when the train needs to reach a point later than it could have.</p><p>This can be done in several different ways:</p><ul><li>Delaying the train departure</li><li>Lengthening a stop</li><li>Forcing the train to go slower for a while (with something called &ldquo;engineering allowances&rdquo;)</li></ul><p>We keep track of how much delay we can add at any given point to handle
 departure and stop changes. For engineering allowances, we&rsquo;re identifying
 how much delay we can add if the train slows down then immediately speeds up.</p></div><div class=td-content style=page-break-before:always><h1 id=pg-c9c90509c24fb3380f6ddecb0296f003>6 - The actual pathfinding</h1><p>Once we have a graph that describes the entire search space,

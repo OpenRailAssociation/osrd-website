@@ -122,10 +122,10 @@ time shift is 1:00.</li><li>At some point, an edge becomes unavailable 20 minute
 train passage. The value is now at 20 for any edge accessed from here.</li><li>The departure time is then delayed by 5 minutes to avoid a conflict.
 The maximum time shift value is now at 15 minutes.</li><li>This process is applied until the destination is found,
 or until no more delay can be added this way.</li></ul></blockquote><h4 id=engineering-allowances>Engineering allowances</h4><p>Once the maximum delay is at 0, the delay needs to be added
-between two points of the path.</p><p><img src=/en/docs/reference/design-docs/stdcm/pathfinding_module/conflict_avoidance/engineering_allowance.png alt="Engineering allowances (1/2)"></p><p>The idea is the same as the one used to fix speed discontinuities:
+between two points of the path.</p><p><img src=engineering_allowance.png alt="Engineering allowances (1/2)"></p><p>The idea is the same as the one used to fix speed discontinuities:
 new edges are created, replacing the previous ones.
 The new edges have an engineering allowance, to add the delay where
-it is possible.</p><p><img src=/en/docs/reference/design-docs/stdcm/pathfinding_module/conflict_avoidance/engineering_allowance_edges.png alt="Engineering allowances (2/2)"></p><p>computing an
+it is possible.</p><p><img src=engineering_allowance_edges.png alt="Engineering allowances (2/2)"></p><p>computing an
 <a href=https://osrd.fr/en/docs/explanation/running_time_calculation/allowances/ title=allowances>engineering allowance</a>
 is a feature of the running-time
 calculation module. It adds a given delay between two points of

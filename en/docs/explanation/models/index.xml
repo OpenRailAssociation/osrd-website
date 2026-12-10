@@ -3,7 +3,7 @@
 &lt;/font>
 &lt;p>This page gives an example of how the data formats are used to describe an infrastructure in &lt;strong>OSRD&lt;/strong>.&lt;/p>
 &lt;p>For this purpose, let&amp;rsquo;s take as an example the following toy infrastructure:&lt;/p>
-&lt;p>&lt;img src="https://osrd.fr/en/docs/explanation/models/data-models-full-example/svg_diagrams/small_infra_diagram.drawio.en.svg" alt="Toy infrastructure diagram">&lt;/p>
+&lt;p>&lt;img src="svg_diagrams/small_infra_diagram.drawio.en.svg" alt="Toy infrastructure diagram">&lt;/p>
 
 
 &lt;div class="alert alert-info" role="alert">
