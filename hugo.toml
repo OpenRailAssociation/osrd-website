@@ -93,6 +93,7 @@ version_menu = "Releases"
 
 [markup]
 [markup.goldmark]
+duplicateResourceFiles = true
 [markup.goldmark.renderer]
 unsafe = true
 [markup.highlight]
