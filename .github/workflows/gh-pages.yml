@@ -11,7 +11,7 @@ jobs:
   deploy:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v7
         with:
           submodules: recursive  # Fetch the theme and its submodules
           fetch-depth: 1  # the dependency of the themes have very long histories
