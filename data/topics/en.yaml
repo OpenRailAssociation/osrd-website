@@ -1,17 +1,17 @@
 - img: "/images/about/topics/conception.jpg"
   title: "Railway design"
   desc: "Modify the&nbsp;rail infrastructure and&nbsp;timetables to&nbsp;design realistic scenarios"
-  link: "/docs/"
+  link: "docs/"
 
 - img: "/images/about/topics/capacity_analysis.jpg"
   title: "Capacity Analysis"
   desc: "Identify conflicts and&nbsp;visualize the&nbsp;allocated capacity to&nbsp;optimize a&nbsp;transport&nbsp;plan"
-  link: "/docs/reference/design-docs/conflict-detection/"
+  link: "docs/reference/design-docs/conflict-detection/"
 
 - img: "/images/about/topics/short_term_planning.jpg"
   title: "Short-term planning"
   desc: "Automatically add new&nbsp;trains to&nbsp;a&nbsp;timetable using the&nbsp;residual capacity"
-  link: "/docs/reference/design-docs/stdcm/"
+  link: "docs/reference/design-docs/stdcm/"
 
 - img: "/images/about/topics/open_source.jpg"
   title: "Open source development"
@@ -26,4 +26,4 @@
 - img: "/images/about/topics/interoperability.jpg"
   title: "Designed for interoperability"
   desc: "Simulate prospective infrastructures formats and&nbsp;custom signalling systems"
-  link: "/docs/reference/design-docs/"
+  link: "docs/reference/design-docs/"
