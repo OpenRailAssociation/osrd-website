@@ -8,7 +8,7 @@
 
       <div class="carousel-item {{ if eq $index 0 }}active{{ end }}">
         <img
-        src="{{ $item.img }}"
+        src="{{ $item.img | relURL }}"
         alt="{{ $item.legend }}"
         >
         <legend>{{ $item.legend }}</legend>
