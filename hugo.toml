@@ -13,6 +13,9 @@ enableRobotsTXT = true
 # Will give values to .Lastmod etc.
 enableGitInfo = false
 
+[security]
+allowContent = [".*"]
+
 # Comment out to enable taxonomies in Docsy
 # disableKinds = ["taxonomy", "taxonomyTerm"]
 
