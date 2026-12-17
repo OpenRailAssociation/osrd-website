@@ -1,5 +1,5 @@
 <div class="card-topic">
-	<img src="{{ .img }}" alt="{{ .title }}" >
+	<img src="{{ .img | relURL }}" alt="{{ .title }}" >
   <h3>{{ .title }}</h3>
   <p>{{ .desc | safeHTML }}</p>
 	{{ if .link }}
