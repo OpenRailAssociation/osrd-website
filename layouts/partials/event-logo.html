@@ -2,6 +2,7 @@
 {{ $currentDay := now.Day }}
 {{ $events := site.Data.events }}
 {{ $logoPath := "/images/logo/logo-osrd-color-white.svg" }}
+{{ $logoPath = "icons/logo.svg" }}
 {{ $logoAlt := "OSRD Logo" }}
 
 
@@ -28,10 +29,14 @@
   {{ end }}
 
   {{ if $isInPeriod }}
-    {{ $logoPath = .logo }}
+    {{ $logoPath = .path }}
     {{ $logoAlt = printf "%s %s" .name $logoAlt }}
     {{ break }}
   {{ end }}
 {{ end }}
 
-<img class="main-logo" src="{{ $logoPath }}" alt="{{ $logoAlt }}" />
+    
+<span class="navbar-logo">
+  {{ $logo := resources.Get $logoPath }}
+  {{ if $logo }}{{ $logo.Content | safeHTML }}{{ end }}
+</span> 

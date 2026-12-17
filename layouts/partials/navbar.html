@@ -3,10 +3,8 @@
 
     <a class="navbar-brand" href="{{ .Site.Home.RelPermalink }}">
       {{ if .Site.Params.ui.navbar_logo }}
-<span class="navbar-logo">
-  {{ $logo := resources.Get "icons/logo.svg" }}
-  {{ if $logo }}{{ $logo.Content | safeHTML }}{{ end }}
-</span>      {{ end }}
+          {{ partial "event-logo.html "}}
+     {{ end }}
 <span>{{ .Site.Title }}</span>
 </a>
 
